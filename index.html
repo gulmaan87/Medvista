@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedVista – Your Trusted Path to MBBS Abroad</title>
+  <meta name="description" content="MedVista is India's premier MBBS abroad consultancy. Get expert guidance for studying medicine in Russia, Philippines, Kazakhstan, Georgia, Kyrgyzstan & Bangladesh. Free counselling available." />
+  <meta name="keywords" content="MBBS abroad, study medicine abroad, MBBS Russia, MBBS Philippines, MBBS Kazakhstan, medical college abroad, NMC approved, MCI approved" />
+  <meta property="og:title" content="MedVista – Your Trusted Path to MBBS Abroad" />
+  <meta property="og:description" content="Trusted MBBS abroad consultancy helping students secure seats in top medical universities worldwide." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://medvista.in" />
+  <link rel="canonical" href="https://medvista.in" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=4" />
+  <style>
+    /* FORCE LIGHT THEME - Override any cached CSS */
+    :root {
+      --white: #ffffff;
+      --off-white: #f8fafc;
+      --text-heading: #0f172a;
+      --text-body: #334155;
+      --text-muted: #64748b;
+      --text-light: #94a3b8;
+      --blue-50: #eff6ff;
+      --blue-100: #dbeafe;
+      --blue-200: #bfdbfe;
+      --blue-600: #2563eb;
+      --blue-700: #1d4ed8;
+      --border-light: #e2e8f0;
+      --border-medium: #cbd5e1;
+      --grad-primary: linear-gradient(135deg,#2563eb,#1d4ed8);
+      --grad-hero: linear-gradient(160deg,#eff6ff 0%,#f0fdf4 40%,#fefce8 100%);
+      --shadow-xs: 0 1px 4px rgba(0,0,0,.06);
+      --shadow-sm: 0 2px 10px rgba(0,0,0,.08);
+      --shadow-md: 0 8px 30px rgba(0,0,0,.10);
+      --shadow-lg: 0 20px 60px rgba(0,0,0,.12);
+      --shadow-blue: 0 8px 30px rgba(37,99,235,.20);
+      --radius-pill: 9999px; --radius-md: 14px; --radius-lg: 20px; --radius-xl: 28px; --radius-sm: 8px;
+      --t: 0.25s cubic-bezier(0.4,0,0.2,1);
+      --t-slow: 0.5s cubic-bezier(0.4,0,0.2,1);
+      --green-100: #dcfce7; --green-500: #22c55e; --green-700: #15803d;
+      --amber-500: #f59e0b; --amber-600: #d97706;
+      --whatsapp: #25d366; --whatsapp-dark: #128c7e;
+      --section-py: clamp(5rem,8vw,7rem);
+      --font-body: 'Inter',-apple-system,sans-serif;
+      --font-display: 'Outfit','Inter',sans-serif;
+    }
+    html { background: #ffffff; }
+    body { background: #ffffff !important; color: #334155 !important; }
+    .hero-wrapper { background: linear-gradient(160deg,#eff6ff 0%,#f0fdf4 40%,#fefce8 100%) !important; }
+    .hero { background: transparent !important; }
+    .navbar:not(.scrolled) { background: transparent !important; }
+    .navbar.scrolled { background: rgba(255,255,255,0.96) !important; border-bottom: 1px solid #e2e8f0 !important; box-shadow: 0 2px 10px rgba(0,0,0,.08) !important; }
+    .logo-text { color: #0f172a !important; } .logo-accent { color: #2563eb !important; }
+    .nav-link { color: #64748b !important; }
+    .nav-link:hover { color: #2563eb !important; background: #eff6ff !important; }
+    .hamburger span { background: #0f172a !important; }
+    .hero-title { color: #0f172a !important; }
+    .hero-subtitle { color: #64748b !important; }
+    .hero-badge { background: #fff !important; border-color: #e2e8f0 !important; color: #1d4ed8 !important; }
+    .hero-stats { background: #fff !important; border-color: #e2e8f0 !important; box-shadow: 0 2px 10px rgba(0,0,0,.08) !important; }
+    .stat-number { color: #1d4ed8 !important; } .stat-label { color: #64748b !important; }
+    .hero-floating-card { background: #fff !important; border-color: #e2e8f0 !important; }
+    .hero-floating-card strong { color: #0f172a !important; } .hero-floating-card span { color: #64748b !important; }
+    .trust-bar { background: #fff !important; border-color: #e2e8f0 !important; }
+    .trust-item { color: #64748b !important; }
+    .about-section,.contact-section,.services-section,.testimonials-section { background: #ffffff !important; }
+    .destinations-section,.process-section,.faq-section { background: #f8fafc !important; }
+    .section-title { color: #0f172a !important; }
+    .section-subtitle { color: #64748b !important; }
+    .section-tag { background: #eff6ff !important; border-color: #bfdbfe !important; color: #2563eb !important; }
+    .dest-card { background: #fff !important; border-color: #e2e8f0 !important; }
+    .dest-name { color: #0f172a !important; }
+    .dest-highlights li { color: #334155 !important; }
+    .service-card { background: #f8fafc !important; border-color: #e2e8f0 !important; }
+    .service-card:hover { background: #fff !important; }
+    .svc-title { color: #0f172a !important; } .svc-desc { color: #64748b !important; }
+    .svc-icon-wrap { background: #eff6ff !important; border-color: #dbeafe !important; }
+    .process-step { background: #fff !important; border-color: #e2e8f0 !important; }
+    .step-title { color: #0f172a !important; } .step-desc { color: #64748b !important; }
+    .step-number { color: #dbeafe !important; }
+    .testi-card { background: #f8fafc !important; border-color: #e2e8f0 !important; }
+    .testi-card.featured { background: #eff6ff !important; }
+    .testi-text { color: #334155 !important; } .testi-name { color: #0f172a !important; }
+    .faq-item { background: #fff !important; border-color: #e2e8f0 !important; }
+    .faq-question { color: #0f172a !important; }
+    .faq-answer p { color: #334155 !important; }
+    .about-text { color: #334155 !important; }
+    .about-feature { color: #334155 !important; }
+    .feature-check { background: #dcfce7 !important; color: #15803d !important; }
+    .contact-desc { color: #64748b !important; }
+    .contact-form-wrap { background: #f8fafc !important; border-color: #e2e8f0 !important; }
+    .form-group input, .form-group select, .form-group textarea { background: #fff !important; border-color: #e2e8f0 !important; color: #0f172a !important; }
+    .form-group label { color: #334155 !important; }
+    .cd-icon { background: #eff6ff !important; border-color: #dbeafe !important; }
+    .contact-detail strong { color: #64748b !important; }
+    .contact-detail a, .contact-detail span { color: #334155 !important; }
+    .back-to-top { background: #fff !important; border-color: #cbd5e1 !important; color: #64748b !important; }
+    .mobile-menu { background: #fff !important; }
+    .mobile-nav-link { color: #64748b !important; }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="MedVista Home">
+        <span class="logo-icon">⚕</span>
+        <span class="logo-text">Med<span class="logo-accent">Vista</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#destinations" class="nav-link">Destinations</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#faq" class="nav-link">FAQs</a></li>
+        <li><a href="#contact" class="nav-cta-link">Free Counselling</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <ul class="mobile-nav-links">
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#destinations" class="mobile-nav-link">Destinations</a></li>
+      <li><a href="#services" class="mobile-nav-link">Services</a></li>
+      <li><a href="#process" class="mobile-nav-link">Process</a></li>
+      <li><a href="#testimonials" class="mobile-nav-link">Reviews</a></li>
+      <li><a href="#faq" class="mobile-nav-link">FAQs</a></li>
+      <li><a href="#contact" class="mobile-nav-link mobile-nav-cta">Free Counselling →</a></li>
+    </ul>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <div class="hero-wrapper">
+  <section class="hero" id="hero" aria-label="Hero section">
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-up">
+        <span class="badge-dot"></span>
+        NMC Approved Universities Only
+      </div>
+      <h1 class="hero-title animate-fade-up delay-1">
+        Study MBBS Abroad<br />
+        <span class="hero-gradient-text">Without Compromising</span><br />
+        Your Dream
+      </h1>
+      <p class="hero-subtitle animate-fade-up delay-2">
+        MedVista has guided <strong>2,000+ students</strong> to top medical universities in Russia, Philippines, Kazakhstan, Georgia &amp; more — with zero upfront fees.
+      </p>
+      <div class="hero-actions animate-fade-up delay-3">
+        <a href="#contact" class="btn btn-primary" id="hero-cta-btn">
+          Get Free Counselling
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://wa.me/919999999999?text=Hi%20MedVista%2C%20I%27m%20interested%20in%20MBBS%20Abroad." class="btn btn-whatsapp" id="hero-whatsapp-btn" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+      <div class="hero-stats animate-fade-up delay-4">
+        <div class="stat-item">
+          <span class="stat-number" data-target="2000">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Students Placed</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="15">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Partner Universities</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="10">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="6">0</span><span class="stat-suffix"></span>
+          <span class="stat-label">Countries Covered</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual animate-slide-left delay-2">
+      <div class="hero-card-main">
+        <div class="hero-card-glow"></div>
+        <img src="assets/hero-illustration.png" alt="MBBS Abroad medical education concept" class="hero-img" />
+        <div class="hero-floating-card card-1">
+          <span class="fc-icon">🎓</span>
+          <div>
+            <strong>Admission Confirmed</strong>
+            <span>Riya S. – RUDN University</span>
+          </div>
+        </div>
+        <div class="hero-floating-card card-2">
+          <span class="fc-icon">🌍</span>
+          <div>
+            <strong>Visa Approved</strong>
+            <span>Arjun K. – Philippines</span>
+          </div>
+        </div>
+        <div class="hero-floating-card card-3">
+          <span class="fc-icon">⭐</span>
+          <div>
+            <strong>4.9 / 5 Rating</strong>
+            <span>Verified Reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div><!-- /hero-wrapper -->
+
+  <!-- ===================== TRUST BAR ===================== -->
+  <section class="trust-bar" aria-label="Trust indicators">
+    <div class="trust-container">
+      <div class="trust-item">
+        <span class="trust-icon">✅</span>
+        <span>NMC / MCI Approved</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <span class="trust-icon">🏛️</span>
+        <span>WHO Listed Universities</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <span class="trust-icon">📜</span>
+        <span>ECFMG Eligible Programs</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <span class="trust-icon">🔒</span>
+        <span>Zero Hidden Fees</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <span class="trust-icon">🤝</span>
+        <span>End-to-End Support</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section about-section" id="about" aria-label="About MedVista">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-card-stack">
+            <div class="about-img-card">
+              <img src="assets/about-students.png" alt="Happy medical students at university" class="about-img" />
+            </div>
+            <div class="about-badge-card badge-experience">
+              <span class="ab-num">10+</span>
+              <span class="ab-lbl">Years of<br/>Excellence</span>
+            </div>
+            <div class="about-badge-card badge-success">
+              <span class="ab-icon">🏆</span>
+              <span class="ab-lbl">98% Visa<br/>Success Rate</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-tag">About MedVista</div>
+          <h2 class="section-title">We've Turned 2,000+ Dreams Into<br /><span class="text-gradient">Medical Degrees</span></h2>
+          <p class="about-text">
+            Founded in 2014, MedVista is India's most trusted MBBS abroad consultancy. We specialize in helping students — especially those who couldn't secure NEET seats — access world-class medical education at a fraction of Indian private college costs.
+          </p>
+          <p class="about-text">
+            Our team of <strong>experienced counsellors</strong>, alumni mentors, and education experts guide you through every step: shortlisting universities, document prep, visa applications, and post-arrival support.
+          </p>
+          <div class="about-features">
+            <div class="about-feature" id="about-feat-1">
+              <span class="feature-check">✓</span>
+              <span>Personalized university matching based on your NEET score & budget</span>
+            </div>
+            <div class="about-feature" id="about-feat-2">
+              <span class="feature-check">✓</span>
+              <span>Only NMC-approved, globally recognized medical universities</span>
+            </div>
+            <div class="about-feature" id="about-feat-3">
+              <span class="feature-check">✓</span>
+              <span>Transparent fee structure — no hidden charges, ever</span>
+            </div>
+            <div class="about-feature" id="about-feat-4">
+              <span class="feature-check">✓</span>
+              <span>Dedicated support team available 7 days a week</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary" id="about-cta-btn">Start Your Journey</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DESTINATIONS ===================== -->
+  <section class="section destinations-section" id="destinations" aria-label="MBBS destinations">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Top Destinations</div>
+        <h2 class="section-title">6 Countries. World-Class<br /><span class="text-gradient">Medical Education.</span></h2>
+        <p class="section-subtitle">All our partner universities are NMC-approved, WHO-listed, and recognized by global medical councils.</p>
+      </div>
+      <div class="destinations-grid">
+
+        <!-- Russia -->
+        <div class="dest-card" id="dest-russia">
+          <div class="dest-card-img">
+            <img src="assets/dest-russia.png" alt="Moscow Russia" loading="lazy" />
+            <div class="dest-card-flag">🇷🇺</div>
+          </div>
+          <div class="dest-card-inner">
+            <h3 class="dest-name">Russia</h3>
+            <div class="dest-badge">Most Popular</div>
+            <ul class="dest-highlights">
+              <li><span>💰</span> From ₹25–35 Lakhs total</li>
+              <li><span>⏱</span> 6-year MBBS program</li>
+              <li><span>🏫</span> Top: RUDN, Sechenov</li>
+              <li><span>✅</span> NMC approved</li>
+            </ul>
+            <a href="#contact" class="dest-cta" id="dest-russia-cta">Enquire Now →</a>
+          </div>
+        </div>
+
+        <!-- Philippines -->
+        <div class="dest-card" id="dest-philippines">
+          <div class="dest-card-img">
+            <img src="assets/dest-philippines.png" alt="Manila Philippines" loading="lazy" />
+            <div class="dest-card-flag">🇵🇭</div>
+          </div>
+          <div class="dest-card-inner">
+            <h3 class="dest-name">Philippines</h3>
+            <div class="dest-badge badge-new">Top Rated</div>
+            <ul class="dest-highlights">
+              <li><span>💰</span> From ₹30–40 Lakhs total</li>
+              <li><span>⏱</span> 5.5-year MD program</li>
+              <li><span>🏫</span> AUP, UV Gullas, Lyceum</li>
+              <li><span>✅</span> NMC + ECFMG eligible</li>
+            </ul>
+            <a href="#contact" class="dest-cta" id="dest-ph-cta">Enquire Now →</a>
+          </div>
+        </div>
+
+        <!-- Kazakhstan -->
+        <div class="dest-card" id="dest-kazakhstan">
+          <div class="dest-card-img">
+            <img src="assets/dest-kazakhstan.png" alt="Astana Kazakhstan" loading="lazy" />
+            <div class="dest-card-flag">🇰🇿</div>
+          </div>
+          <div class="dest-card-inner">
+            <h3 class="dest-name">Kazakhstan</h3>
+            <ul class="dest-highlights">
+              <li><span>💰</span> From ₹20–30 Lakhs total</li>
+              <li><span>⏱</span> 5-year MBBS program</li>
+              <li><span>🏫</span> KazNU, SKMA, KazMUNO</li>
+              <li><span>✅</span> NMC approved</li>
+            </ul>
+            <a href="#contact" class="dest-cta" id="dest-kz-cta">Enquire Now →</a>
+          </div>
+        </div>
+
+        <!-- Georgia -->
+        <div class="dest-card" id="dest-georgia">
+          <div class="dest-card-img">
+            <img src="assets/dest-georgia.png" alt="Tbilisi Georgia" loading="lazy" />
+            <div class="dest-card-flag">🇬🇪</div>
+          </div>
+          <div class="dest-card-inner">
+            <h3 class="dest-name">Georgia</h3>
+            <ul class="dest-highlights">
+              <li><span>💰</span> From ₹35–45 Lakhs total</li>
+              <li><span>⏱</span> 6-year MD program</li>
+              <li><span>🏫</span> TSMU, AIETI, Batumi Shota</li>
+              <li><span>✅</span> EU-standard curriculum</li>
+            </ul>
+            <a href="#contact" class="dest-cta" id="dest-geo-cta">Enquire Now →</a>
+          </div>
+        </div>
+
+        <!-- Kyrgyzstan -->
+        <div class="dest-card" id="dest-kyrgyzstan">
+          <div class="dest-card-inner">
+            <div class="dest-flag">🇰🇬</div>
+            <h3 class="dest-name">Kyrgyzstan</h3>
+            <div class="dest-badge badge-budget">Budget-Friendly</div>
+            <ul class="dest-highlights">
+              <li><span>💰</span> From ₹18–25 Lakhs total</li>
+              <li><span>⏱</span> 5-year MBBS program</li>
+              <li><span>🏫</span> KSMA, KRSU, Osh State</li>
+              <li><span>🌡️</span> English medium</li>
+              <li><span>✅</span> NMC approved</li>
+            </ul>
+            <a href="#contact" class="dest-cta" id="dest-kg-cta">Enquire Now →</a>
+          </div>
+        </div>
+
+        <!-- Bangladesh -->
+        <div class="dest-card" id="dest-bangladesh">
+          <div class="dest-card-inner">
+            <div class="dest-flag">🇧🇩</div>
+            <h3 class="dest-name">Bangladesh</h3>
+            <ul class="dest-highlights">
+              <li><span>💰</span> From ₹40–55 Lakhs total</li>
+              <li><span>⏱</span> 5.5-year MBBS program</li>
+              <li><span>🏫</span> Dhaka National, Rangpur</li>
+              <li><span>🌡️</span> English medium</li>
+              <li><span>✅</span> NMC + Indian syllabus</li>
+            </ul>
+            <a href="#contact" class="dest-cta" id="dest-bd-cta">Enquire Now →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PHOTO GALLERY STRIP ===================== -->
+  <section class="photo-strip" aria-label="Student life gallery">
+    <div class="photo-strip-inner">
+      <div class="photo-strip-item">
+        <img src="assets/about-students.png" alt="Medical students together" loading="lazy" />
+        <div class="photo-strip-caption">🎓 Students at Partner Universities</div>
+      </div>
+      <div class="photo-strip-item">
+        <img src="assets/counsellor-session.png" alt="Free counselling session" loading="lazy" />
+        <div class="photo-strip-caption">💬 Free Counselling Sessions</div>
+      </div>
+      <div class="photo-strip-item">
+        <img src="assets/medical-university.png" alt="University campus" loading="lazy" />
+        <div class="photo-strip-caption">🏛️ World-Class University Campuses</div>
+      </div>
+      <div class="photo-strip-item">
+        <img src="assets/student-life.png" alt="Student life abroad" loading="lazy" />
+        <div class="photo-strip-caption">📚 Student Life Abroad</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="section services-section" id="services" aria-label="Our services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">What We Offer</div>
+        <h2 class="section-title">Everything You Need,<br /><span class="text-gradient">Under One Roof</span></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" id="svc-counselling">
+          <div class="svc-icon-wrap">
+            <span class="svc-icon">🎯</span>
+          </div>
+          <h3 class="svc-title">Free Counselling</h3>
+          <p class="svc-desc">1-on-1 sessions with certified education counsellors to help you choose the right country, university, and program based on your NEET score and budget.</p>
+        </div>
+        <div class="service-card" id="svc-university">
+          <div class="svc-icon-wrap">
+            <span class="svc-icon">🏫</span>
+          </div>
+          <h3 class="svc-title">University Selection</h3>
+          <p class="svc-desc">We shortlist only NMC-approved, FMGE-friendly universities with proven track records. No risky or unrecognized institutions.</p>
+        </div>
+        <div class="service-card" id="svc-docs">
+          <div class="svc-icon-wrap">
+            <span class="svc-icon">📄</span>
+          </div>
+          <h3 class="svc-title">Document Preparation</h3>
+          <p class="svc-desc">Complete assistance with application forms, academic documents, translations, medical certificates, and all paperwork required by the university and embassy.</p>
+        </div>
+        <div class="service-card" id="svc-visa">
+          <div class="svc-icon-wrap">
+            <span class="svc-icon">🛂</span>
+          </div>
+          <h3 class="svc-title">Visa Assistance</h3>
+          <p class="svc-desc">98% visa approval rate. We prepare your visa file, coach you for interviews, and handle embassy coordination — from start to stamp.</p>
+        </div>
+        <div class="service-card" id="svc-forex">
+          <div class="svc-icon-wrap">
+            <span class="svc-icon">💱</span>
+          </div>
+          <h3 class="svc-title">Forex & Fee Transfer</h3>
+          <p class="svc-desc">Hassle-free foreign remittance at competitive rates. We guide families through RBI-compliant fee transfers to universities abroad.</p>
+        </div>
+        <div class="service-card" id="svc-arrival">
+          <div class="svc-icon-wrap">
+            <span class="svc-icon">🏠</span>
+          </div>
+          <h3 class="svc-title">Post-Arrival Support</h3>
+          <p class="svc-desc">Airport pickup, hostel/accommodation assistance, local SIM, bank account guidance, and continuous mentoring throughout your MBBS journey.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROCESS ===================== -->
+  <section class="section process-section" id="process" aria-label="How it works">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">How It Works</div>
+        <h2 class="section-title">Your MBBS Abroad Journey<br /><span class="text-gradient">In 6 Simple Steps</span></h2>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step" id="step-1">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3 class="step-title">Free Consultation</h3>
+            <p class="step-desc">Book your free session. Our counsellors analyze your NEET score, academic profile, budget, and preferred country.</p>
+          </div>
+        </div>
+        <div class="process-step" id="step-2">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3 class="step-title">University Shortlisting</h3>
+            <p class="step-desc">We recommend the best-fit NMC-approved universities based on your profile. You choose from our curated list.</p>
+          </div>
+        </div>
+        <div class="process-step" id="step-3">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3 class="step-title">Application & Admission</h3>
+            <p class="step-desc">We prepare and submit all documents. Within days, receive your official Invitation Letter from the university.</p>
+          </div>
+        </div>
+        <div class="process-step" id="step-4">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3 class="step-title">Visa Processing</h3>
+            <p class="step-desc">Our visa experts prepare your complete embassy file, coach you for the interview, and ensure timely approval.</p>
+          </div>
+        </div>
+        <div class="process-step" id="step-5">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h3 class="step-title">Pre-Departure Briefing</h3>
+            <p class="step-desc">Attend our dedicated orientation session covering packing, currency, accommodation, and local culture tips.</p>
+          </div>
+        </div>
+        <div class="process-step" id="step-6">
+          <div class="step-number">06</div>
+          <div class="step-content">
+            <h3 class="step-title">Arrive &amp; Begin MBBS</h3>
+            <p class="step-desc">Our on-ground team receives you, helps with settling in, and provides year-round academic and personal support.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="section testimonials-section" id="testimonials" aria-label="Student testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Student Stories</div>
+        <h2 class="section-title">Real Students. Real<br /><span class="text-gradient">Success Stories.</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card" id="testi-1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"MedVista made my MBBS dream a reality. I had 450 in NEET and couldn't afford private college in India. They placed me in RUDN University, Moscow, and handled everything from visa to airport pickup. Couldn't be happier!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" aria-label="Student avatar">R</div>
+            <div>
+              <strong class="testi-name">Riya Sharma</strong>
+              <span class="testi-info">MBBS Student, Russia | Batch 2023</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card featured" id="testi-2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The team at MedVista is incredibly professional. They answered all my parents' questions patiently, arranged a university interaction session, and my visa was approved in just 12 days. The support doesn't stop after admission — they genuinely care."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" aria-label="Student avatar">A</div>
+            <div>
+              <strong class="testi-name">Arjun Kumar</strong>
+              <span class="testi-info">MBBS Student, Philippines | Batch 2023</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card" id="testi-3">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"I was skeptical about studying abroad, but MedVista walked my family through every detail. The fee structure was exactly as promised — zero hidden costs. My counsellor Priya didi was available even on weekends. 10/10 recommend!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" aria-label="Student avatar">S</div>
+            <div>
+              <strong class="testi-name">Sneha Patil</strong>
+              <span class="testi-info">MBBS Student, Kazakhstan | Batch 2024</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card" id="testi-4">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Got admitted to a top Georgian medical university in under 3 weeks. MedVista's speed, transparency, and after-admission support is unmatched. Even helped me find a good Indian mess near the campus!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" aria-label="Student avatar">M</div>
+            <div>
+              <strong class="testi-name">Mohammed Rafiq</strong>
+              <span class="testi-info">MBBS Student, Georgia | Batch 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="section faq-section" id="faq" aria-label="Frequently asked questions">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Common Questions</div>
+        <h2 class="section-title">Everything You Need<br /><span class="text-gradient">To Know</span></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item" id="faq-1">
+          <button class="faq-question" aria-expanded="false">
+            Is MBBS abroad recognized in India?
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. All universities we work with are approved by the National Medical Commission (NMC, formerly MCI). Graduates must pass the FMGE (Foreign Medical Graduates Examination) or NEXT exam to practice in India — just like any Indian medical graduate. Our coaching support helps students prepare for this exam.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-2">
+          <button class="faq-question" aria-expanded="false">
+            What is the minimum NEET score required?
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>The minimum requirement is qualifying NEET (350+ recommended). However, students with lower scores may also be eligible depending on the country and university. Contact us for a personalized assessment — we've placed students with 300+ scores in excellent programs.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-3">
+          <button class="faq-question" aria-expanded="false">
+            How much does MBBS abroad cost in total?
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Total expenses (tuition + accommodation + living) typically range from ₹18–55 Lakhs depending on the country, spanning 5–6 years. This is often significantly cheaper than Indian private MBBS colleges (₹60–1 Crore+). We provide a detailed fee breakup with no hidden charges.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-4">
+          <button class="faq-question" aria-expanded="false">
+            Is teaching in English in these universities?
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. All our partner universities offer English-medium MBBS programs specifically designed for international students. Clinical rotations are conducted in English, and university exams are also in English. No local language proficiency is required to graduate.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-5">
+          <button class="faq-question" aria-expanded="false">
+            How is food and accommodation handled?
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Most partner universities offer on-campus hostels with Indian mess facilities. MedVista also helps students find verified Indian restaurants and communities near campus, so you'll never feel too far from home. We conduct a pre-departure briefing covering all this.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-6">
+          <button class="faq-question" aria-expanded="false">
+            Does MedVista charge any consultancy fees?
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>The initial counselling, university shortlisting, and eligibility assessment are completely free. We only charge a service fee at the time of application submission, which is fully disclosed upfront. There are absolutely no hidden fees or surprise charges at any stage.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA BANNER ===================== -->
+  <section class="cta-banner" aria-label="Call to action">
+    <div class="cta-banner-content">
+      <h2 class="cta-title">Your MBBS Seat is Waiting.<br />Don't Let It Go to Someone Else.</h2>
+      <p class="cta-subtitle">Seats fill up fast — especially for 2025 batch intakes. Book your free counselling session today.</p>
+      <div class="cta-actions">
+        <a href="#contact" class="btn btn-white" id="cta-banner-btn">Book Free Session</a>
+        <a href="tel:+919999999999" class="btn btn-outline-white" id="cta-call-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          Call Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT FORM ===================== -->
+  <section class="section contact-section" id="contact" aria-label="Contact form">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-tag">Get In Touch</div>
+          <h2 class="section-title">Book Your<br /><span class="text-gradient">Free Counselling</span></h2>
+          <p class="contact-desc">Fill in the form and our expert counsellor will reach out within 24 hours. No pressure, no upselling — just honest, personalized guidance.</p>
+          <div class="contact-details">
+            <div class="contact-detail" id="contact-phone">
+              <span class="cd-icon">📞</span>
+              <div>
+                <strong>Call / WhatsApp</strong>
+                <a href="tel:+919999999999">+91 99999 99999</a>
+              </div>
+            </div>
+            <div class="contact-detail" id="contact-email">
+              <span class="cd-icon">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:info@medvista.in">info@medvista.in</a>
+              </div>
+            </div>
+            <div class="contact-detail" id="contact-address">
+              <span class="cd-icon">📍</span>
+              <div>
+                <strong>Office</strong>
+                <span>New Delhi, India (Pan India Counselling Available)</span>
+              </div>
+            </div>
+          </div>
+          <a href="https://wa.me/919999999999?text=Hi%20MedVista%2C%20I%20want%20to%20know%20about%20MBBS%20Abroad." class="btn btn-whatsapp btn-whatsapp-large" id="contact-whatsapp-btn" target="_blank" rel="noopener noreferrer">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Start WhatsApp Chat
+          </a>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="studentName">Full Name *</label>
+                <input type="text" id="studentName" name="studentName" placeholder="Your full name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="studentPhone">Phone Number *</label>
+                <input type="tel" id="studentPhone" name="studentPhone" placeholder="+91 XXXXX XXXXX" required autocomplete="tel" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="studentEmail">Email Address *</label>
+                <input type="email" id="studentEmail" name="studentEmail" placeholder="your@email.com" required autocomplete="email" />
+              </div>
+              <div class="form-group">
+                <label for="neetScore">NEET Score</label>
+                <input type="number" id="neetScore" name="neetScore" placeholder="e.g., 450" min="0" max="720" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="preferredCountry">Preferred Country</label>
+              <select id="preferredCountry" name="preferredCountry">
+                <option value="">Select a destination (optional)</option>
+                <option value="russia">Russia</option>
+                <option value="philippines">Philippines</option>
+                <option value="kazakhstan">Kazakhstan</option>
+                <option value="georgia">Georgia</option>
+                <option value="kyrgyzstan">Kyrgyzstan</option>
+                <option value="bangladesh">Bangladesh</option>
+                <option value="unsure">Not Sure — Need Guidance</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="studentMessage">Any specific question or concern?</label>
+              <textarea id="studentMessage" name="studentMessage" placeholder="Tell us anything — your NEET score, budget, timeline, or concerns. We're here to help." rows="4"></textarea>
+            </div>
+            <div class="form-check">
+              <input type="checkbox" id="formConsent" name="formConsent" required />
+              <label for="formConsent">I agree to be contacted by MedVista regarding MBBS admissions. <a href="#">Privacy Policy</a></label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit" id="form-submit-btn">
+              Submit — Get Free Guidance
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <div class="form-success" id="formSuccess" aria-live="polite">
+              <span>✅</span> Thank you! Our counsellor will contact you within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">
+            <span class="logo-icon">⚕</span>
+            <span class="logo-text">Med<span class="logo-accent">Vista</span></span>
+          </a>
+          <p class="footer-tagline">Your Trusted Path to MBBS Abroad</p>
+          <p class="footer-desc">Helping Indian students access world-class medical education abroad since 2014. NMC-recognized, parent-trusted, student-proven.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://wa.me/919999999999" class="social-link" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.5C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#000"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About MedVista</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#process">How It Works</a></li>
+            <li><a href="#testimonials">Student Reviews</a></li>
+            <li><a href="#faq">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Destinations</h4>
+          <ul>
+            <li><a href="#destinations">MBBS in Russia</a></li>
+            <li><a href="#destinations">MBBS in Philippines</a></li>
+            <li><a href="#destinations">MBBS in Kazakhstan</a></li>
+            <li><a href="#destinations">MBBS in Georgia</a></li>
+            <li><a href="#destinations">MBBS in Kyrgyzstan</a></li>
+            <li><a href="#destinations">MBBS in Bangladesh</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <span>📞</span>
+              <a href="tel:+919999999999">+91 99999 99999</a>
+            </li>
+            <li>
+              <span>✉️</span>
+              <a href="mailto:info@medvista.in">info@medvista.in</a>
+            </li>
+            <li>
+              <span>📍</span>
+              <span>New Delhi, India</span>
+            </li>
+            <li>
+              <span>⏰</span>
+              <span>Mon–Sat: 9 AM – 7 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 MedVista. All rights reserved. | MedVista – Your Trusted Path to MBBS Abroad</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/919999999999?text=Hi%20MedVista%2C%20I%27m%20interested%20in%20MBBS%20Abroad." class="whatsapp-float" id="whatsapp-float-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
